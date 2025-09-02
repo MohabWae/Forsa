@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عن المنصة - فرصة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      background: linear-gradient(90deg, #00c6ff, #00ff88);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00ff88;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #00c6ff, #00ff88);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    section p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #ddd;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease, background 0.3s ease;
+      animation: slideUp 1.5s ease forwards;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(0, 255, 136, 0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #00ff88;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      margin-top: 50px;
+    }
+
+    footer p {
+      margin: 0;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>فرصة</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">عن المنصة</a>
+      <a href="#">الخدمات</a>
+      <a href="#">تواصل</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>عن منصة فرصة</h2>
+    <p>
+      "فرصة" هي المنصة الذكية التي تستخدم الذكاء الاصطناعي لمحاربة الفقر وكسر الحلقة المغلقة بين البطالة، الجوع، والمرض. 
+      المنصة مش بس أداة رقمية، لكنها جسر حقيقي بيوصل المحتاجين بالفرص، 
+      سواء كانت وظيفة، تعليم، أو دعم صحي.
+    </p>
+    <div class="cards">
+      <div class="card">
+        <h3>🎯 رسالتنا</h3>
+        <p>تقديم حلول عملية باستخدام التكنولوجيا لتقليل نسب الفقر وتحسين حياة الأفراد.</p>
+      </div>
+      <div class="card">
+        <h3>🤖 دور الذكاء الاصطناعي</h3>
+        <p>تحليل البيانات لتحديد احتياجات كل شخص وتقديم حلول مخصصة له.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 رؤيتنا</h3>
+        <p>بناء مجتمع أكثر عدلاً، حيث كل شخص عنده فرصة حقيقية للنمو.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 منصة فرصة - كل الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>

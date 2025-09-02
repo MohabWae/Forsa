@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنشاء حساب جديد - منصة فرصة</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1c1c1c);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(20, 20, 20, 0.95);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 0 20px rgba(0,0,0,0.7);
+    }
+
+    header h1 {
+      font-size: 26px;
+      color: #00e1ff;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00e1ff;
+    }
+
+    .signup-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 90vh;
+      flex-direction: column;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .signup-box {
+      background: rgba(255,255,255,0.05);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.7);
+      text-align: center;
+      width: 380px;
+      backdrop-filter: blur(10px);
+      animation: slideUp 1.5s ease;
+    }
+
+    .signup-box h2 {
+      margin-bottom: 25px;
+      font-size: 26px;
+      color: #00e1ff;
+      letter-spacing: 1px;
+    }
+
+    .signup-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      background: #1f1f1f;
+      color: #fff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .signup-box input:focus {
+      background: #2a2a2a;
+      box-shadow: 0 0 10px #00e1ff;
+    }
+
+    .signup-box button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(45deg, #00e1ff, #007acc);
+      cursor: pointer;
+      transition: transform 0.2s, background 0.4s;
+    }
+
+    .signup-box button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(45deg, #00c0ff, #0066cc);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d0d0d;
+      margin-top: 30px;
+      color: #aaa;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>فرصة</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">عن المنصة</a>
+      <a href="services.html">الخدمات</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <section class="signup-container">
+    <div class="signup-box">
+      <h2>إنشاء حساب جديد</h2>
+      <form id="signupForm">
+        <input type="text" id="newUsername" placeholder="اسم المستخدم" required>
+        <input type="password" id="newPassword" placeholder="كلمة المرور" required>
+        <input type="password" id="confirmPassword" placeholder="تأكيد كلمة المرور" required>
+        <button type="submit">إنشاء الحساب</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 منصة فرصة - جميع الحقوق محفوظة
+  </footer>
+
+  <script>
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const username = document.getElementById("newUsername").value.trim();
+      const password = document.getElementById("newPassword").value.trim();
+      const confirmPassword = document.getElementById("confirmPassword").value.trim();
+
+      if(password !== confirmPassword) {
+        alert("كلمتا المرور غير متطابقتين!");
+        return;
+      }
+
+      // حفظ البيانات في localStorage
+      localStorage.setItem("username", username);
+      localStorage.setItem("password", password);
+
+      alert("تم إنشاء الحساب بنجاح ✅");
+      // التعديل هنا لتوجيه المستخدم للصفحة الرئيسية بعد التسجيل
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>
